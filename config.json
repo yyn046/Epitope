@@ -1,0 +1,37 @@
+{
+  "model": "LBEFuse",
+  "architecture": {
+    "dim": 1280,
+    "evo_dim": 384,
+    "width": 128,
+    "attention_heads": 4,
+    "fusion": "gate",
+    "modality": "both",
+    "adaptive_residual": true,
+    "legacy_attention": false,
+    "no_attention": false,
+    "dropout": 0.1
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "epochs": 30,
+    "patience": 6,
+    "selection_metric": "average_precision"
+  },
+  "objective": {
+    "mode": "dynamic",
+    "alignment": "js",
+    "aux_weight": 0.5,
+    "schedule_unit": "step",
+    "controlled_schedule": false,
+    "project_alignment": false,
+    "alpha": 0.1
+  },
+  "reproducibility": {
+    "seed": 42,
+    "allow_val_overlap": true
+  }
+}

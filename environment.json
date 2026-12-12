@@ -1,0 +1,16 @@
+{
+  "scope": "Observed server environment referenced by the project README",
+  "os": "Ubuntu 22.04.5 LTS",
+  "python": "3.11.5",
+  "packages": {
+    "torch": "1.13.1",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.5.1",
+    "transformers": "4.29.0.dev0",
+    "biopython": "1.79",
+    "scipy": "1.16.3"
+  },
+  "mmseqs2_revision_prefix": "5ce8ef60ffaa",
+  "openfold_revision": "56da08ec75d2b431232477e176fd568f7f3e1860",
+  "openfold_modified_tracked_files": ["setup.py"]
+}
